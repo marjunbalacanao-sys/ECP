@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#161d28">
+<meta name="description" content="Check your next position under DepEd's Expanded Career Progression, prepare your documents, and fill in your forms once.">
+<title>ECP Monitor</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f2a154'/%3E%3Cpath d='M7 24h6v-5h6v-5h6V9' fill='none' stroke='%2321160b' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<aside class="side" id="side">
+  <div class="brand"><span class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 24h6v-5h6v-5h6V9"/></svg></span><span class="lbl">ECP Monitor</span>
+    <button class="fold" id="fold" type="button" aria-label="Collapse menu" aria-expanded="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 7l-5 5 5 5"/></svg></button></div>
+  <nav aria-label="Main menu" id="nav"></nav>
+  <button class="who" data-view="account" hidden></button>
+</aside>
+
+<div class="page">
+  <header class="top">
+    <div class="brand small"><span class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 24h6v-5h6v-5h6V9"/></svg></span><span>ECP Monitor</span></div>
+    <p class="crumb">ECP Monitor <span aria-hidden="true">/</span> <b id="crumb"></b></p>
+    <button class="btn slim" data-view="check">Check a position</button>
+    <button class="who" data-view="account" hidden></button>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="v-home" class="view" hidden></section>
+    <section id="v-check" class="view" hidden>
+      <div class="intro">
+        <h1>Where can you move up?</h1>
+        <p>Click your current position, then your target. You'll see right away if you can apply and what to prepare.</p>
+      </div>
+      <div class="split">
+        <div class="board" aria-label="Career ladder">
+          <div class="mode" role="group" aria-label="What you are choosing">
+            <button data-mode="cur"><small>Current</small><b id="mCur"></b></button>
+            <button data-mode="tgt"><small>Target</small><b id="mTgt"></b></button>
+          </div>
+          <div class="ladder-head"><span>Classroom teaching</span><span>SG</span><span>School administration</span></div>
+          <div id="ladder" class="ladder"></div>
+        </div>
+        <div id="result" class="result"></div>
+      </div>
+      <div id="details"></div>
+    </section>
+    <section id="v-data" class="view" hidden></section>
+    <section id="v-apps" class="view" hidden></section>
+    <section id="v-files" class="view" hidden></section>
+    <section id="v-users" class="view" hidden></section>
+    <section id="v-account" class="view" hidden></section>
+    <section id="v-privacy" class="view" hidden></section>
+  </main>
+
+  <footer>
+    <p><b>Sources:</b> DepEd Orders 019, 024, and 034, s. 2025; DepEd ECP FAQs; CSC Guide to Filling Out the PDS (Revised 2026). Last checked: December 22, 2026.</p>
+    <p>This is only a guide and not an official DepEd or CSC website. Your SDO's HRMO and HRMPSB have the final say.</p>
+    <p id="footData"></p>
+  </footer>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="templates.js"></script>
+<script src="forms.js"></script>
+<script src="form-view.js"></script>
+<script src="home.js"></script>
+<script src="login.js"></script>
+<script src="cloud.js"></script>
+<script src="developer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
